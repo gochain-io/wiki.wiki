@@ -51,3 +51,8 @@ contract MyToken {
 5. Click Deploy Contract
 6. Copy the contents of MyToken.bin into the Bytecode field
 7. Click Send!
+***
+### After a few seconds your contract will be deployed and you’ll get a contract address, copy the address and save it somewhere. That address is what people will use to interact with your contract.
+#### Example: 0xd0a6e6c54dbc68db5db3a091b171a77407ff7ccf
+
+***
