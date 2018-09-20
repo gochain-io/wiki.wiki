@@ -1,13 +1,13 @@
 
 ***
-# A Guide for GoChain
+## Deploying a Smart Contract
 
 ## Resources
 1. [MyEtherWallet](https://www.myetherwallet.com/)
 2. [VS Code](https://code.visualstudio.com/)
 3. [VS Code Solidity Extension](https://marketplace.visualstudio.com/items?itemName=JuanBlanco.solidity)
 ***
-## Deploying a Smart Contract
+## Deploying
 ### Sample Solidity Code
 To get started, copy the code sample below and paste into VS Code in a new file called mytoken.sol
 
