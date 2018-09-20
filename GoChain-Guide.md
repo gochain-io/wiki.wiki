@@ -6,6 +6,7 @@
 1. [MyEtherWallet](https://www.myetherwallet.com/)
 2. [VS Code](https://code.visualstudio.com/)
 3. [VS Code Solidity Extension](https://marketplace.visualstudio.com/items?itemName=JuanBlanco.solidity)
+4. Get some GO — Ask for some free testnet GO in our Testnet [Telegram](https://t.me/gochain_testnet) or buy some on KuCoin to deploy to mainnet
 ***
 ## Deploying
 ### Sample Solidity Code
@@ -41,4 +42,12 @@ contract MyToken {
 1. Compile the code by clicking on 'compile' or pressing F5
 2. This will create a few files in a bin/ directory, open MyToken.bin. This contains your contract bytecode, which you’ll use below.
 ***
-
+## Deploy your Contract
+### This is really easy using the GoChain Wallet:
+1. Go to https://wallet.gochain.io/
+2. In the top right, choose TestNet
+3. Click Open Wallet
+4. Paste your private key for your testnet wallet that has the GO you got from our Telegram
+5. Click Deploy Contract
+6. Copy the contents of MyToken.bin into the Bytecode field
+7. Click Send!
