@@ -5,11 +5,11 @@
 ## Resources
 1. [MyEtherWallet](https://www.myetherwallet.com/)
 2. [VS Code](https://code.visualstudio.com/)
-3. [VS Code Solidity Extension](https://marketplace.visualstudio.com/items?itemName=JuanBlanco.solidity)
+   3. [VS Code Solidity Extension](https://marketplace.visualstudio.com/items?itemName=JuanBlanco.solidity)
 
 
 
-4. Get some GO — Ask for some free testnet GO in our Testnet [Telegram](https://t.me/gochain_testnet) or buy some on KuCoin to deploy to mainnet
+   4. Get some GO — Ask for some free testnet GO in our Testnet [Telegram](https://t.me/gochain_testnet) or buy some on KuCoin to deploy to mainnet
 ***
 ## Deploying
 ### Sample Solidity Code
