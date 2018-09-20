@@ -9,7 +9,8 @@
 ***
 ## Deploying
 ### Sample Solidity Code
-To get started, copy the code sample below and paste into VS Code in a new file called mytoken.sol
+
+* To get started, copy the code sample below and paste into VS Code in a new file called mytoken.sol
 
 ```
 pragma solidity ^0.4.20;
@@ -36,3 +37,8 @@ contract MyToken {
 }
 ```
 ***
+### Compile the code
+1. Compile the code by clicking on 'compile' or pressing F5
+2. This will create a few files in a bin/ directory, open MyToken.bin. This contains your contract bytecode, which you’ll use below.
+***
+
